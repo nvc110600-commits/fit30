@@ -1,0 +1,11 @@
+FIT 30 V1.0
+1. Giải nén ZIP. Vào github.com, đăng nhập hoặc tạo tài khoản.
+2. New repository, đặt tên fit30, chọn Public, Create repository.
+3. Add file > Upload files. Tải index.html, app.js, manifest.json, sw.js, icon.png vào thư mục gốc. Commit changes.
+4. Settings > Pages > Deploy from a branch > main > / (root) > Save. Chờ GitHub hiển thị địa chỉ website.
+5. Trên iPhone mở địa chỉ đó bằng Safari, Chia sẻ > Thêm vào màn hình chính > Thêm. Mở app khi có mạng lần đầu để tải bộ nhớ offline.
+6. Cài đặt > chọn 20:00 > Tạo lịch nhắc iPhone. Mở tệp ICS và thêm vào Lịch; nếu không mở được từ Files, gửi tệp qua Mail rồi mở đính kèm. Kiểm tra Cài đặt > Thông báo > Lịch. Lịch bắt đầu thứ Hai kế tiếp (hoặc hôm nay nếu là thứ Hai), 72 buổi từ thứ 2 đến thứ 7, nhắc trước 5 phút và đúng giờ. Có thể dùng Nhắc nhở iPhone nếu nhập ICS không thành công.
+7. Giáo án > chọn tuần thủ công. Tuần đầu 30 giây tập/30 giây nghỉ. Bấm Bắt đầu. Giữ app ở màn hình trước; iOS có thể ngừng timer khi khóa máy. Khi quay lại app, tiếp tục thủ công.
+8. Tiến độ > nhập cân nặng, vòng bụng. Cài đặt > Xuất dữ liệu JSON để sao lưu. Không đưa dữ liệu cá nhân lên GitHub.
+9. Nếu ăn no, đợi thêm đến khi thoải mái; thường 1,5–2 giờ hoặc lâu hơn. Nếu đau, chóng mặt, dừng tập.
+Giới hạn: hình minh họa hiện là biểu tượng, không phải GIF kỹ thuật. Giọng nói tùy iOS. Chưa thử trên iPhone thực tế. Lịch nhắc do Lịch iPhone quản lý, không phải push từ app. Dữ liệu lưu localStorage, có thể mất khi xóa dữ liệu web. Không tích hợp Apple Health. Thời lượng lịch sử là thời lượng dự kiến, có ghi số mục bỏ qua.
