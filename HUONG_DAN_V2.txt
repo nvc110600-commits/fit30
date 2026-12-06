@@ -1,0 +1,9 @@
+FIT 30 V2 – SMART COACH
+1. Trong V1, Cài đặt > Xuất dữ liệu JSON để sao lưu.
+2. Giải nén ZIP. Mở repository fit30 hiện tại trên GitHub, tab Code > Add file > Upload files.
+3. Tải 6 file index.html, app.js, poses.js, sw.js, manifest.json, icon.png vào thư mục gốc. Commit changes. Không tạo repository mới.
+4. Tab Actions: đợi Pages build and deployment thành công. Mở lại link cũ trên Safari, tải lại, đóng và mở lại ứng dụng màn hình chính. Có thể cần hai lần để cập nhật cache. Kiểm tra tiêu đề V2.
+5. Cài đặt > Thử âm thanh. Bật âm lượng media, giọng nói. Giọng Việt phụ thuộc iOS. Nếu không nghe, dùng đồng hồ và tiếng beep.
+6. Bắt đầu tập. Tuần 1–2 mặc định 30/30; tuần 3–4 40/20. Giữ màn hình mở. Khi rời ứng dụng, buổi tập tạm dừng.
+7. Lịch iPhone cũ vẫn dùng được; không nhập trùng. Dữ liệu V1 dùng cùng khóa localStorage, sao lưu trước khi cập nhật.
+Hình minh họa là sơ đồ tư thế tĩnh tự vẽ, không phải ảnh người thật hay GIF, chưa được chuyên gia kiểm định. Bài tự thêm chưa có hình. Chưa thử trên iPhone thật.
